@@ -1,0 +1,27 @@
+# Executables and logs
+*.exe
+*.log
+*.out
+
+# Object / binary files
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lib
+*.exp
+*.pdb
+
+# Build folders
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+.vs/
+
+# Temporary files
+*.tmp
+*.cache

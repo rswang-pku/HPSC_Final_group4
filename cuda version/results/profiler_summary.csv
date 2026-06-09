@@ -1,0 +1,5 @@
+device,method,nx,ny,block,omega,iterations,time_sec,mupdates_per_sec,final_delta,max_error,case,cmd
+NVIDIA GeForce RTX 3050 Ti Laptop GPU,jacobi,1024,1024,16x16,1.85,1000,0.312777,3339.391938,0.0002413563,nan,prof_jacobi,.\laplace_cuda.exe --nx 1024 --ny 1024 --method jacobi --max-iters 1000 --tol 0 --check-every 1000 --no-verify
+NVIDIA GeForce RTX 3050 Ti Laptop GPU,jacobi-shared,1024,1024,16x16,1.85,1000,0.244477,4272.321341,0.0002413563,nan,prof_jacobi_shared,.\laplace_cuda.exe --nx 1024 --ny 1024 --method jacobi-shared --max-iters 1000 --tol 0 --check-every 1000 --no-verify
+NVIDIA GeForce RTX 3050 Ti Laptop GPU,rbgs,1024,1024,16x16,1.0,1000,0.590654,1768.350255,0.0002409879,nan,prof_rbgs,.\laplace_cuda.exe --nx 1024 --ny 1024 --method rbgs --max-iters 1000 --tol 0 --check-every 1000 --no-verify
+NVIDIA GeForce RTX 3050 Ti Laptop GPU,sor,1024,1024,16x16,1.85,1000,0.593216,1760.713019,0.000228829,nan,prof_sor,.\laplace_cuda.exe --nx 1024 --ny 1024 --method sor --omega 1.85 --max-iters 1000 --tol 0 --check-every 1000 --no-verify
